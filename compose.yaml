@@ -1,0 +1,8 @@
+services:
+  chip8:
+    build: .
+    environment:
+      WAYLAND_DISPLAY: ${WAYLAND_DISPLAY:-wayland-0}
+      XDG_RUNTIME_DIR: /tmp/runtime
+    volumes:
+      - ${XDG_RUNTIME_DIR:-/run/desktop/mnt/host/wslg/runtime-dir}:/tmp/runtime
